@@ -1,0 +1,6 @@
+space/
+├── server.js
+├── server.bat
+└── public/
+    └── main.html
+    └── clock/              # Нова папка для годинника
